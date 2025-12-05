@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Learn MCP ext-apps SDK",
+      "completed": true,
+      "createdAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Build task viewer PoC",
+      "completed": false,
+      "createdAt": "2024-01-15T11:00:00Z"
+    },
+    {
+      "id": "3",
+      "title": "Add filtering functionality",
+      "completed": true,
+      "createdAt": "2024-01-15T12:00:00Z"
+    },
+    {
+      "id": "4",
+      "title": "Test with MCP host",
+      "completed": false,
+      "createdAt": "2024-01-15T13:00:00Z"
+    },
+    {
+      "id": "5",
+      "title": "Write documentation",
+      "completed": false,
+      "createdAt": "2024-01-15T14:00:00Z"
+    },
+    {
+      "id": "mite6ot8dbwxqekttkp",
+      "title": "write about MCP Apps",
+      "completed": true,
+      "createdAt": "2025-12-05T21:43:57.980Z"
+    }
+  ]
+}
